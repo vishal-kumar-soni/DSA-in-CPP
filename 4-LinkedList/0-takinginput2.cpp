@@ -19,17 +19,17 @@ Node* takeInput() {
     cin >> data;
 
     Node* head = NULL;
-    Node* tail = NULL;
+    Node* curr = NULL;
 
     while (data != -1) {
         Node* newNode = new Node(data);
 
         if (head == NULL) {
             head = newNode;
-            tail = newNode;
+            curr = newNode;
         } else {
-            tail->next = newNode;
-            tail = newNode;
+            curr->next = newNode;
+            curr = newNode;
         }
 
         cin >> data;
@@ -48,8 +48,9 @@ void Traversal(Node* head) {
 }
 
 int main() {
-    cout << "Enter linked list values (-1 to stop): ";
+    cout << "Enter linked list values (-1 to stop) "<<endl;
     Node* head = takeInput();
     Traversal(head);
+
     return 0;
 }
