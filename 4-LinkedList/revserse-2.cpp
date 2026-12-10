@@ -1,5 +1,6 @@
 #include<bits/stdc++.h>
-using namespace std ;
+using namespace std;
+
 class Node{
     public:
     int data ;
@@ -13,8 +14,8 @@ class Node{
 
 Node* reverse(Node* head){
     Node* curr = head;
-
     Node* prev = NULL;
+
     while(curr){
         Node* nextNode = curr->next;
         curr->next = prev;
@@ -23,10 +24,8 @@ Node* reverse(Node* head){
         curr = nextNode;
 
     }
-
     return prev;
 }
-
 
 int main(){
    int n;
@@ -55,9 +54,10 @@ int main(){
     
     Node* temp = res;
     while(temp){
-        cout<<temp->data<<" ";
+        cout<<temp->data<<" -> ";
         temp = temp->next;
     }
+    cout<<"NULL";
 
     return 0;
 }
