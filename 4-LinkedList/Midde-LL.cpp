@@ -12,7 +12,7 @@ class Node {
     }
 };
 
-Node* deleteMiddle(Node* head){
+Node* Middle(Node* head){
     Node* slow = head;
     Node* fast = head;
 
@@ -39,11 +39,8 @@ int main(){
     node3->next = node4;
     node4->next = tail;
 
-    Node* curr = deleteMiddle(head);
-    while (curr){
-        cout<<curr->data<<" ";
-        curr = curr->next;
-    }
+    Node* res = Middle(head);
+    cout<<res->data;
     
     return 0;
 }
