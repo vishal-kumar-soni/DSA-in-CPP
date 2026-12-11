@@ -22,7 +22,7 @@ int getDecimalValue(Node* head){
 
     int decimal = 0;
     curr = head;
-    while(curr!=NULL){
+    while(curr){
        decimal+=curr->data*(pow(2,i));
        i--;
        curr = curr->next;
@@ -32,13 +32,14 @@ int getDecimalValue(Node* head){
 
 
 int main(){
-    Node* head = new Node(0);
+    Node* head = new Node(1);
     Node* n2 = new Node(0);
+    Node* n3 = new Node(1);
     Node* tail = new Node(1);
 
     head->next = n2;
-    n2->next = tail;
-    tail->next = NULL;
+    n2->next = n3;
+    n3->next = tail;
 
     cout<<getDecimalValue(head);
 }
