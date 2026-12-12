@@ -68,11 +68,6 @@ Node* Rotate(Node* head, int k){
 
     return head;
 
-    // let c = head;
-    // while (c) {
-    //     console.log(c.data)
-    //     c = c.next
-    // }
 }
 
 int main(){
@@ -90,7 +85,7 @@ int main(){
     n3->next = n4;
     n4->next = tail;
 
-    Node* curr = Rotate(head, 4);
+    Node* curr = Rotate(head, 2);
 
     while(curr != NULL){
         cout<<curr->data<<" -> ";
@@ -100,3 +95,6 @@ int main(){
     
     return 0;
 }
+
+// TC = O(3n + 2k)
+// SC = O(1)
