@@ -46,8 +46,8 @@ int main(){
     n3->next = n4;
     n4->next = tail;
 
-    int target = 15;
-    Node *curr = GetNth(Head, target);
+    int key = 15;
+    Node *curr = GetNth(Head, key);
 
     while (curr){
         cout << curr->data<<endl;
