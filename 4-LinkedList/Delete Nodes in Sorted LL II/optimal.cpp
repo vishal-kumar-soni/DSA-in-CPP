@@ -35,7 +35,6 @@ Node* deleteNode(Node* head){
             curr = curr->next;
         }else{
             Node* nextNode = curr->next;
-            cout<<temp->data<<" "<<curr->data<<endl;
             if(prev->data == curr->data || nextNode->data == curr->data){}
             else{
                 temp->next = curr;
