@@ -56,8 +56,8 @@ vector<int> MaximumSubArray(vector<int>&arr, int k){
 }
 
 int main(){
-    vector<int> arr = {120, -1, 17, 8, -16, 20, 23, 1}; //120 17 17 20 23 23  
-    int k =3;
+    vector<int> arr = {9,10,9,-7,-4,-8,2,-6}; // [10,10,9,2] X
+    int k = 5;
 
     vector<int> res = MaximumSubArray(arr, k);
 
