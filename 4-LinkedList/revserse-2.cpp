@@ -12,20 +12,6 @@ class Node{
     }
 };
 
-Node* reverse(Node* head){
-    Node* curr = head;
-    Node* prev = NULL;
-
-    while(curr){
-        Node* nextNode = curr->next;
-        curr->next = prev;
-
-        prev = curr;
-        curr = nextNode;
-
-    }
-    return prev;
-}
 
 int main(){
    int n;
