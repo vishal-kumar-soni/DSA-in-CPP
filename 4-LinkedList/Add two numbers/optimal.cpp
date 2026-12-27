@@ -78,25 +78,26 @@ Node* addTwoNum(Node* head1, Node* head2){
         }
         curr = curr->next;
     }
-    return Node* ans = new Node(0);
+    Node* ans = new Node(0);
+    return ans;
 
 }
 
 int main(){
 
-    Node *head1 = new Node(9);
-    Node *n1 = new Node(9);
-    Node *n2 = new Node(9);
+    Node *head1 = new Node(2);
+    Node *n1 = new Node(4);
+    Node *n2 = new Node(3);
 
     head1->next = n1;
     n1->next = n2;
 
-    Node *head2 = new Node(9);
-    // Node *m1 = new Node(9);
-    // Node *m2 = new Node(8);
+    Node *head2 = new Node(5);
+    Node *m1 = new Node(6);
+    Node *m2 = new Node(4);
 
-    // head2->next = m1;
-    // m1->next = m2;
+    head2->next = m1;
+    m1->next = m2;
 
     Node* curr = addTwoNum(head1, head2);
 
